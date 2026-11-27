@@ -13,6 +13,7 @@ let
   #   hash=$(nix-prefetch-url --type sha256 "$url")
   #   nix hash to-sri --type sha256 "$hash"
   versionShas = {
+    "1.13.4" = "sha256-zxZY8TuR+szNV9QUZNcSWg5IodJPSQYtcVMtBNTsQTA=";
     "1.13.1" = "sha256-Dy4YyN6mCiyHEdCJzZYS96jfOUuJ5SCAlv5YZ2R+CQg=";
     "1.13.0" = "sha256-iXXaYcEopeXe0+cZ6GjajIeB3reteRPTf7mb4CqBkEs=";
     "1.12.7" = "sha256-Tn6ed2Y00kg1JQ3mfN45sNSvFbxDLrIGl+a+bCjqaeg=";
@@ -25,6 +26,7 @@ let
     "1.11.6" = "sha256-6Z5S4gKdhFCXxo8jctg2GG8Os/uJep3eC9+e6SUNA9U=";
     "1.11.0" = "sha256-vPgVVT/aLteRBSTIyqGJyOgZGkCnmd2LX77Q2d1riCw=";
     "1.11.0-rc1" = "sha256-2dfKgQhxhau7ijdcQfc03upuomrvLcQNmUZ/jFx8yNY=";
+    "1.10.14" = "sha256-b9ebrWYKTjQgXakxvdOvxthmE6gYm3as7LJubwamc4Y=";
     "1.10.12" = "sha256-sMUN/jSddv/IWA0k4MC+YjmIptke1XrYtzwBN/0nvA0=";
     "1.10.10" = "sha256-anigOnHHq3kuhnPcXO25GOA38IHOtYtQlx37fGTFv4E=";
     "1.10.9" = "sha256-Wi0sUiRZS2g8l+cwTLckB/vPC+SgGHeJy6Gi9z8Mvwk=";
