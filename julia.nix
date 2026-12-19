@@ -13,6 +13,7 @@ let
   #   hash=$(nix-prefetch-url --type sha256 "$url")
   #   nix hash to-sri --type sha256 "$hash"
   versionShas = {
+    "1.13.5" = "sha256-PkO1EOQXTSz3EdGB7raYD4cRYiTqydjJoOwh1uyKytE=";
     "1.13.4" = "sha256-zxZY8TuR+szNV9QUZNcSWg5IodJPSQYtcVMtBNTsQTA=";
     "1.13.1" = "sha256-Dy4YyN6mCiyHEdCJzZYS96jfOUuJ5SCAlv5YZ2R+CQg=";
     "1.13.0" = "sha256-iXXaYcEopeXe0+cZ6GjajIeB3reteRPTf7mb4CqBkEs=";
